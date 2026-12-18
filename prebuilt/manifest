@@ -1,0 +1,12 @@
+# Release OCI layers for awesome-os/cap-installer (data-only, SHA-256 pinned)
+# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-t0088257f.310b2987.d2f1289b.0
+abi=0088257f
+signature=310b2987
+impl=d2f1289b
+version=0.0.0-t0088257f.310b2987.d2f1289b.0
+release=https://github.com/awesome-os/cap-installer/releases/download/v0.0.0-t0088257f.310b2987.d2f1289b.0
+source_commit=0000000000000000000000000000000000000000
+win32_x86_64=d70d3521168572fd3f2c2deb5af310ec5544d5e4146c880cdd0d1b1c0b55f4c4
+linux_x86_64=d70d3521168572fd3f2c2deb5af310ec5544d5e4146c880cdd0d1b1c0b55f4c4
+linux_aarch64=d70d3521168572fd3f2c2deb5af310ec5544d5e4146c880cdd0d1b1c0b55f4c4
+darwin_arm64=d70d3521168572fd3f2c2deb5af310ec5544d5e4146c880cdd0d1b1c0b55f4c4

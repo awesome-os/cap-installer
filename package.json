@@ -1,0 +1,15 @@
+{
+  "name": "@awesome-os/cap-installer",
+  "version": "0.0.0-t0088257f.310b2987.d2f1289b.0",
+  "type": "module",
+  "description": "Awesome-OS GPT partitioning, chroot OCI-CAS hydration, and guarded system installer capability",
+  "exports": {
+    ".": "./src/index.mts",
+    "./capability": "./src/capability.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/installer.test.mts",
+    "build:prebuilt": "node scripts/build-prebuilt.mts --pack"
+  },
+  "license": "Apache-2.0"
+}

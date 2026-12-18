@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.cap-installer",
+  "name": "Awesome-OS System Installer",
+  "version": "0.0.0-t0088257f.310b2987.d2f1289b.0",
+  "license": "Apache-2.0",
+  "author": "awesome-os",
+  "description": "GPT disk partitioning, chroot OCI-CAS hydration, and guarded bare-metal system installation capability for Awesome-OS.",
+  "kinds": [
+    "service"
+  ],
+  "isolation": "section",
+  "osCaps": [
+    "PROACTOR_NATIVE_IO",
+    "PROCESS_JOB_TREE"
+  ],
+  "provides": [
+    "installer.listDisks",
+    "installer.planPartition",
+    "installer.chrootPlan",
+    "installer.install"
+  ],
+  "requires": [],
+  "entryPoints": {
+    "main": "src/index.mts",
+    "capability": "src/capability.mts"
+  },
+  "prebuilt": "prebuilt/manifest",
+  "triplet": {
+    "abi": "0088257f",
+    "signature": "310b2987",
+    "impl": "d2f1289b"
+  }
+}
